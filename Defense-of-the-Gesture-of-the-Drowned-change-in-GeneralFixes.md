@@ -2,7 +2,7 @@ I (and Rein, the mod's author) have gotten asked about this change a lot, as it'
 
 Gesture's issue in vanilla is that it is a powerful lunar item with a very weak downside. The combination of lots of lunar coins and an instabuy lunar item in vanilla creates this sense of it being a viable build all of the time, which in my opinion, is very unhealthy for the game. Adding a break chance makes it more situational like all of the others, instead of nearly universally being good. Let's be honest here, is automatic activation really a downside with most builds? Especially with Capacitor...
 
-Gesture did receive a significant buff to its cooldown reduction scaling (15% -> 50% and it scales exponentially), allowing for some incredibly fast equipment use. This does increase the break chance, but it essentially turns equipment into a consumable that you pick up right before a tough boss fight or something, and it can absolutely carry you sometimes. And it's not actually as bad as you think for breaking. The average uses scales exponentially coming out to:
+Gesture did receive a significant buff to its cooldown reduction scaling (15% -> 50% and it scales exponentially), allowing for some incredibly fast equipment use. This does increase the break chance, but it essentially turns equipment into a consumable that you pick up right before a tough boss fight or something, and it can absolutely carry you sometimes. And it's not actually as bad as you think for breaking. The average uses scale exponentially, coming out to:
 1 Gesture = ~40 uses
 2 Gestures = ~20 uses
 etc.
