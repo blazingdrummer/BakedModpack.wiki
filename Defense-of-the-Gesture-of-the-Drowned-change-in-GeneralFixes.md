@@ -11,3 +11,5 @@ As for equipment-based builds, there are still a lot of build paths that people 
 1. Clover does apply to Gesture's break chance, massively decreasing the chance of it breaking. See https://riskofrain2.gamepedia.com/57_Leaf_Clover for details on how clover affects scaling.
 2. Fuel Cells still exist. 7 of them is enough to support infinite tonic through cooldown reduction alone. (https://riskofrain2.gamepedia.com/Fuel_Cell), and even if you have less than that, you still can use charges smartly to extend your uptime massively.
 3. Soulbound Catalyst still exists. It massively improves equipment-based builds. Yes, both it and Clover are red items, and thus not reliable strategies for a build every run, but this is a roguelike, where the beauty of the game is RNG-based sometimes.
+
+The only real downside is having to manually activate things like Tonic. The possibility of a fix for this has been discussed, but I also believe it can be argued there's an element of skill you lose in tracking cooldowns, etc, for when you just barely have enough items to support it.
