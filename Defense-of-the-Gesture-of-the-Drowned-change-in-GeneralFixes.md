@@ -14,4 +14,4 @@ As for equipment-based builds, there are still a lot of build paths that people 
 
 The only real downside is having to manually activate things like Tonic. The possibility of a fix for this has been discussed, but I also believe it can be argued there's an element of skill you lose in tracking cooldowns, etc, for when you just barely have enough items to support it.
 
-There have also been discussions of reworking this system entirely...
+There also are plans to rework this system entirely to be based off of durability instead of a random chance.
