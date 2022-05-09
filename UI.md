@@ -1,0 +1,5 @@
+- hold **TAB** and hover to see:
+  - current character stats
+  - advanced descriptions for items, equipment, abilities, and buffs
+  - calculated stat bonuses and ability proc chances
+- sorts inventory by tier -> stack count -> pickup order
