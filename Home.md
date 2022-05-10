@@ -1,5 +1,3 @@
-# BakedModpack Wiki
-
 This is intended to be a resource describing the added features and behaviors of the pack.
 If you are looking for further details, check the linked Thunderstore page for each mod, but keep in mind that I may have changed default behaviors through the config or even through custom code.
 

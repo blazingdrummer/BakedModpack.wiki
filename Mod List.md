@@ -1,5 +1,3 @@
-# Mod List
-
 ## Backend
 - [BepInExPack](https://thunderstore.io/package/bbepis/BepInExPack/)
 - [HookGenPatcher](https://thunderstore.io/package/RiskofThunder/HookGenPatcher/)
