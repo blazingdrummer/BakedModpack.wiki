@@ -1,5 +1,5 @@
 ## [DebugToolkit](https://thunderstore.io/package/IHarbHD/DebugToolkit/)
-- this mod adds many useful commands to the RoR2 console for testing and debugging purposes
+- adds many useful commands to the RoR2 console for testing and debugging purposes
   - the console can be opened using `ctrl + alt + ~`
   - once you open the console once, you should only have to press `~` to open and close it again
 - the list of available commands can be found on the mod's [Thunderstore page](https://thunderstore.io/package/IHarbHD/DebugToolkit/)
